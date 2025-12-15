@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sigm-up-Form_Ujan Sengupta</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="left">
+        <div id="backimg">
+            <img src="camlogo.png" alt="a camera logo" class="logo">
+            <div class="logotext">Photo</div>
+        </div>
+        <div class="credits">Photo by Omar Houchaimi on pexels</div>
+    </div>
+    <div id="main">
+        <div class="header">
+           This is the best photography club int the internet!!! Sign up now
+           and become a part of this huge community.
+        </div>
+        <div class="main">
+            <form method="POST">
+                <div>
+                    <label for="fname">first name:</label>
+                    <input type="text" id="fname" name="fname" placeholder="Henry" required>
+                </div>
+
+                <div>
+                    <label for="lname">last name:</label>
+                    <input type="text" id="lname" name="lname" placeholder="Cavill" required>
+                </div>
+                <br>
+                <div>
+                    <label for="mail">email:</label>
+                    <input type="email" id="mail" name="mail" placeholder="henrycavil@gmail.com" required>
+                </div>
+                <div>
+                    <label for="Phone">Phone no:</label>
+                    <input type="number" id="phone" name="phone" minlength="10" maxlength="10" required>
+                </div>
+                <br>
+                <div>
+                    <label for="pass">password:</label>
+                    <input type="password" id="pass" name="pass" minlength="5" maxlength="12" required>
+                </div>
+                <div>
+                    <label for="cpass">confirm password:</label>
+                    <input type="password" id="cpass" name="cpass" minlength="5" maxlength="12" required>
+                </div>
+
+                <div>
+                    <input type="submit" id="submit" value="Create Account">
+                </div>
+            </form>
+        </div>
+        <div class="footer">
+        </div>
+    </div>
+</body>
+</html>

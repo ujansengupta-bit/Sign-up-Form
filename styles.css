@@ -1,0 +1,38 @@
+
+body{
+    display: flex;
+    flex-direction: row;
+}
+#backimg{
+    display: flex;
+    width: 450px;
+    height: 700px;
+    justify-content: center;
+    align-items: center;
+}
+.left{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    width: 450px;
+    height: fit-content;
+    background-image: url("pexels-omarhouc-752525.jpg");
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: contain;
+}
+.logo{
+    height: 70px;
+}
+.logotext{
+    height: 70px;
+    font-size: 70px;
+    text-align: center;
+    background: transparent;
+    color: rgb(255, 255, 255);
+    background: transparent;
+    backdrop-filter: blur(6px);
+}
+.credits{
+    color: aliceblue;
+}
