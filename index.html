@@ -5,6 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sigm-up-Form_Ujan Sengupta</title>
     <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=BBH+Hegarty&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+    
 </head>
 <body>
     <div class="left">
@@ -16,45 +20,55 @@
     </div>
     <div id="main">
         <div class="header">
-           This is the best photography club int the internet!!! Sign up now
-           and become a part of this huge community.
+           This is the best photography club in the internet!!!
+           Lorem ipsum, dolor sit amet consectetur adipisicing elit. Pariatur commodi iure quasi cum eaque molestiae, id magnam?
+           <p>Sign up now and become a part of this huge community.</p>
         </div>
         <div class="main">
             <form method="POST">
-                <div>
-                    <label for="fname">first name:</label>
-                    <input type="text" id="fname" name="fname" placeholder="Henry" required>
-                </div>
+                <div class="first">
+                    <div>
+                        <label for="fname">First name:</label>
+                        <input type="text" id="fname" name="fname" placeholder="Henry" required>
+                    </div>
 
-                <div>
-                    <label for="lname">last name:</label>
-                    <input type="text" id="lname" name="lname" placeholder="Cavill" required>
+                    <div>
+                        <label for="lname">Last name:</label>
+                        <input type="text" id="lname" name="lname" placeholder="Cavill" required>
+                    </div>
                 </div>
                 <br>
-                <div>
-                    <label for="mail">email:</label>
-                    <input type="email" id="mail" name="mail" placeholder="henrycavil@gmail.com" required>
-                </div>
-                <div>
-                    <label for="Phone">Phone no:</label>
-                    <input type="number" id="phone" name="phone" minlength="10" maxlength="10" required>
+                <div class="second">
+                    <div>
+                        <label for="mail">Email:</label>
+                        <input type="email" id="mail" name="mail" placeholder="henrycavil@gmail.com" required>
+                    </div>
+                    <div>
+                        <label for="Phone">Phone no:</label>
+                        <input type="number" id="phone" name="phone" placeholder="9999999999" minlength="10" maxlength="10" required>
+                    </div>
                 </div>
                 <br>
-                <div>
-                    <label for="pass">password:</label>
-                    <input type="password" id="pass" name="pass" minlength="5" maxlength="12" required>
+                <div class="third">
+                    <div>
+                        <label for="pass">password:</label>
+                        <input type="password" id="pass" name="pass" minlength="5" maxlength="12" required>
+                    </div>
+                    <div>
+                        <label for="cpass">confirm password:</label>
+                        <input type="password" id="cpass" name="cpass" minlength="5" maxlength="12" required>
+                    </div>
                 </div>
-                <div>
-                    <label for="cpass">confirm password:</label>
-                    <input type="password" id="cpass" name="cpass" minlength="5" maxlength="12" required>
-                </div>
-
-                <div>
+                <div class="submit">
                     <input type="submit" id="submit" value="Create Account">
                 </div>
             </form>
         </div>
         <div class="footer">
+            <div class="question">
+                Already have an account?
+            </div>
+            <div class="login">Log in</div>
         </div>
     </div>
 </body>

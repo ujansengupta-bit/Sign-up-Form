@@ -2,6 +2,7 @@
 body{
     display: flex;
     flex-direction: row;
+    background-color: black;
 }
 #backimg{
     display: flex;
@@ -35,4 +36,63 @@ body{
 }
 .credits{
     color: aliceblue;
+}
+
+.header{
+    display: flex;
+    flex-direction: column;
+    font-family: "Google Sans", sans-serif;
+    color: aliceblue;
+    font-size: 20px;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    height: 200px;
+}
+.footer{
+    display: flex;
+    flex-direction: column;
+    color: aliceblue;
+    font-family: "Roboto Mono", monospace;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+}
+
+.main{
+    display: flex;
+    font-family: "Rubik", sans-serif;
+    color: azure;
+    justify-content: center;
+    align-items: center;
+}
+
+.first, .second, .third {
+    display: flex;
+    gap: 20px;           
+    margin-bottom: 15px;
+    align-items: flex-start;
+    color: hotpink;
+}
+.first > div, 
+.second > div, 
+.third > div {
+    display: flex;
+    flex-direction: column;                 
+}
+.submit{
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+}
+
+#submit{
+    color: hotpink;
+    background-color: black;
+    border: 3px solid hotpink;
+    border-radius: 10px;
+    font-size: 20px;
+}
+.login{
+    color: hotpink;
 }
